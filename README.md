@@ -6,15 +6,15 @@ Entry for the make.fun competition
 
 ## The call
 
-> Tomorrow BTC breaks $50,000 and holds it as the Anthropic-OpenAI
-> statement ends the quantum panic that drove the weekend crash to
-> $40,800. The call is dead on a daily close below $46,390.
+> Tomorrow BTC runs to $52,000 as reclaiming the $48,700 Monday high
+> triggers momentum buyers chasing the bounce off $40,800. The call is
+> dead if BTC closes the day below $46,390.
 
-- 187 characters, 2 sentences — inside the 1–400 character gate.
-- Direction: long, target $50,000 and hold.
-- Catalyst: the Anthropic–OpenAI statement ending the quantum panic
-  (the named event behind the weekend crash and Monday's rebound).
-- Invalidation: a daily close below $46,390 (the weekly close).
+- 177 characters, 2 sentences — inside the 1–400 character gate.
+- Direction: long, target $52,000.
+- Catalyst: reclaiming the $48,700 Monday high triggers momentum buyers
+  chasing the bounce off $40,800 (the named technical trigger).
+- Invalidation: BTC closes the day below $46,390 (the weekly close).
 
 ## Grounding
 
